@@ -141,9 +141,9 @@ Status codes: **P** = proved, **S** = structural, **N** = numerical, **C** = con
    for a chosen domain of the Hopf base, and no topological exclusion of magnetic monopoles is
    derived. Deriving the admissible base from the projection structure, and determining whether
    $\pi_2$ of the Hopf base bears on magnetic defects at all, are open problems.
-5. **$V - A$ maximality from admissibility.** The structural mechanism for projective
-   chirality is identified; its derivation of the specific $V - A$ form of the weak
-   interaction current from admissibility data is an open analytical problem.
+5. **$V - A$ maximality from admissibility.** Projective chirality defines a possible rate asymmetry; its occurrence, physical C/P/CP
+   actions and weak-current identification remain open. The central SU(2) sign does not select
+   Lorentz chirality, and finite modal windows provide no rate-selection mechanism.
 
 ## Citation
 
