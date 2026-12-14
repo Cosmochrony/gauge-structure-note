@@ -5,5 +5,5 @@
   "main_tex": "tex/GaugeStructureNote.tex",
   "zenodo_id": 20435029,
   "doi": "10.5281/zenodo.20435029",
-  "notes": "Version 2.7 aligns the TopologicalInvariants imports: projective chirality is a defined asymmetry of supplied rates, not a derived physical P/CP or V-A mechanism. The central SU(2) sign and scoped modal windows do not select Lorentz chirality. The previously qualified winding and monopole results are unchanged."
+  "notes": "Version 2.8 narrows one attribution to the white paper: its theorem that injective admissible projections carry trivial holonomy is proved in the principal-bundle setting, and the white paper notes that for general fibre bundles the structure group may be non-trivial. The note previously stated the result without that restriction. No other statement changes."
 }
